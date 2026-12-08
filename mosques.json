@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-06T22:27:01.110Z",
+  "lastUpdated": "2026-12-08T04:32:59.872Z",
   "source": "scraper",
   "mosques": [
     {
@@ -93,7 +93,7 @@
         "dhuhr": "13:35",
         "asr": "17:10",
         "maghrib": "20:30",
-        "isha": "22:10",
+        "isha": "22:15",
         "jummah": "13:00"
       }
     }
