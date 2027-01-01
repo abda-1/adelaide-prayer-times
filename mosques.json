@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-31T21:29:11.295Z",
+  "lastUpdated": "2027-01-01T21:46:46.798Z",
   "source": "scraper",
   "mosques": [
     {
@@ -90,9 +90,9 @@
       "sourceUrl": "https://awqat.com.au/sa/akm/iqamafixed.js",
       "times": {
         "fajr": "04:50",
-        "dhuhr": "13:40",
+        "dhuhr": "13:45",
         "asr": "17:20",
-        "maghrib": "20:40",
+        "maghrib": "20:45",
         "isha": "22:25",
         "jummah": "13:15"
       }
